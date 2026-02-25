@@ -46,7 +46,7 @@
     "next-iron-session": "^4.2.0",
     "nodemailer": "^6.9.3",
     "nodemailer-html-to-text": "^3.2.0",
-    "npm": "^9.7.2",
+    "npm": "^11.10.1",
     "p-map": "^6.0.0",
     "postcss": "^8.4.26",
     "qrcode": "^1.5.3",
